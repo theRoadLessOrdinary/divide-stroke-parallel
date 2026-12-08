@@ -2,6 +2,8 @@
 
 An Inkscape extension that replaces a stroked path with several thinner parallel paths that together cover the same band.
 
+![Divide Stroke into Parallel Paths demo](docs/demo.gif)
+
 Menu: **Extensions > Map's Edge Tools > General > Paths > Divide Stroke into Parallel Paths** (extension ID `maps_edge.divide_stroke_parallel`). It is also a button on the [Map's Edge Tool Panel](https://github.com/theRoadLessOrdinary/maps-edge-panel).
 
 ## Using it
